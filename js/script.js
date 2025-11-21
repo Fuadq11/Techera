@@ -231,7 +231,7 @@ document.querySelectorAll('.top-btn').forEach(button => {
                 showModal('PMS - Layihə İdarəetmə Sistemi', 'Layihələri effektiv idarə etmək üçün professional sistem. Ətraflı məlumat üçün əlaqə saxlayın.');
                 break;
             case 'CRTF':
-                showModal('CRTF - Sertifikat Sistemi', 'Beynəlxalq standartlara uyğun sertifikat proqramları. Ətraflı məlumat üçün əlaqə saxlayın.');
+                window.location.href = 'sertifikat-yoxlama.html';
                 break;
             case 'Qeydiyyat':
                 showRegistrationModal();
