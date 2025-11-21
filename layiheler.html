@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layihələr - Techera</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="contact-info">
+                    <span><i class="fas fa-phone"></i> +994 12 555 55 55</span>
+                    <span><i class="fas fa-envelope"></i> info@techera.az</span>
+                </div>
+                <div class="top-buttons">
+                    <button class="top-btn">TMS</button>
+                    <button class="top-btn">PMS</button>
+                    <button class="top-btn">CRTF</button>
+                    <button class="top-btn register-btn">Qeydiyyat</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h2><i class="fas fa-graduation-cap"></i> Techera</h2>
+                </div>
+                <nav class="nav" id="nav">
+                    <ul class="nav-links">
+                        <li><a href="index.html" class="nav-link">Ana səhifə</a></li>
+                        <li class="dropdown">
+                            <a href="haqqimizda.html" class="nav-link dropdown-toggle">Haqqımızda <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="fealiyyet.html">Fəaliyyət istiqamətləri</a></li>
+                                <li><a href="partnyorlar.html">Partnyorlar</a></li>
+                                <li><a href="yenilikler.html">Yeniliklər</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="layiheler.html" class="nav-link active">Layihələr</a></li>
+                        <li><a href="telimler.html" class="nav-link">Təlimlər</a></li>
+                        <li><a href="tedbirler.html" class="nav-link">Tədbirlər</a></li>
+                        <li><a href="elaqe.html" class="nav-link">Əlaqə</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-toggle" id="mobile-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="page-hero-content">
+                <h1 class="page-title">Layihələr</h1>
+                <p class="page-subtitle">Tələbələrimizin real və uğurlu layihələri</p>
+                <nav class="breadcrumb">
+                    <a href="index.html">Ana səhifə</a>
+                    <span>/</span>
+                    <span>Layihələr</span>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Filter -->
+    <section class="project-filter">
+        <div class="container">
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-filter="all">Hamısı</button>
+                <button class="filter-tab" data-filter="web">Web Development</button>
+                <button class="filter-tab" data-filter="mobile">Mobile Apps</button>
+                <button class="filter-tab" data-filter="ai">AI & ML</button>
+                <button class="filter-tab" data-filter="design">UI/UX Design</button>
+                <button class="filter-tab" data-filter="data">Data Science</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="featured-projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Seçilmiş Layihələr</h2>
+                <p class="section-subtitle">Ən uğurlu və innovativ layihələrimiz</p>
+            </div>
+            <div class="featured-grid">
+                <div class="featured-project">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" title="Canlı Demo"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link" title="GitHub"><i class="fab fa-github"></i></a>
+                                <a href="#" class="project-link" title="Ətraflı"><i class="fas fa-info-circle"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-badge featured">Seçilmiş</div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-category">Web Development</span>
+                            <span class="project-date">Oktyabr 2024</span>
+                        </div>
+                        <h3>ShopAZ - E-commerce Platform</h3>
+                        <p>Tam funksional e-ticarət platforması. React, Node.js və MongoDB istifadə edilərək hazırlanmış. Real-time chat, ödəniş sistemi və admin paneli daxildir.</p>
+                        <div class="project-features">
+                            <span><i class="fas fa-check"></i> Real-time messaging</span>
+                            <span><i class="fas fa-check"></i> Payment integration</span>
+                            <span><i class="fas fa-check"></i> Admin dashboard</span>
+                            <span><i class="fas fa-check"></i> Mobile responsive</span>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Socket.io</span>
+                        </div>
+                        <div class="project-team">
+                            <h5>Komanda:</h5>
+                            <div class="team-avatars">
+                                <div class="avatar">
+                                    <i class="fas fa-user"></i>
+                                    <span class="tooltip">Əli Əhmədov</span>
+                                </div>
+                                <div class="avatar">
+                                    <i class="fas fa-user"></i>
+                                    <span class="tooltip">Leyla Həsənova</span>
+                                </div>
+                                <div class="avatar">
+                                    <i class="fas fa-user"></i>
+                                    <span class="tooltip">Rəşad Məmmədov</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="featured-project">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" title="Canlı Demo"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link" title="GitHub"><i class="fab fa-github"></i></a>
+                                <a href="#" class="project-link" title="Ətraflı"><i class="fas fa-info-circle"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-badge award">Mükafatlı</div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-category">Artificial Intelligence</span>
+                            <span class="project-date">Sentyabr 2024</span>
+                        </div>
+                        <h3>SmartDoc - AI Document Analyzer</h3>
+                        <p>Sənədlərin avtomatik analizi və təsnifatı üçün AI sistemi. Natural Language Processing və Computer Vision texnologiyaları istifadə edilib.</p>
+                        <div class="project-features">
+                            <span><i class="fas fa-check"></i> OCR technology</span>
+                            <span><i class="fas fa-check"></i> Text classification</span>
+                            <span><i class="fas fa-check"></i> Multi-language support</span>
+                            <span><i class="fas fa-check"></i> API integration</span>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">TensorFlow</span>
+                            <span class="tech-tag">OpenCV</span>
+                            <span class="tech-tag">FastAPI</span>
+                        </div>
+                        <div class="project-team">
+                            <h5>Komanda:</h5>
+                            <div class="team-avatars">
+                                <div class="avatar">
+                                    <i class="fas fa-user"></i>
+                                    <span class="tooltip">Səbinə Quliyeva</span>
+                                </div>
+                                <div class="avatar">
+                                    <i class="fas fa-user"></i>
+                                    <span class="tooltip">Tural İbrahimov</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- All Projects -->
+    <section class="all-projects">
+        <div class="container">
+            <div class="projects-grid" id="projects-grid">
+                <!-- Web Development Projects -->
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-hospital"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>HealthCare Management</h3>
+                        <p>Xəstəxana idarəetmə sistemi - React və Express.js</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Express.js</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                        <div class="project-author">
+                            <i class="fas fa-user"></i>
+                            <span>Nigar Əliyeva</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>EduPlatform</h3>
+                        <p>Online təhsil platforması - Vue.js və Django</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">Redis</span>
+                        </div>
+                        <div class="project-author">
+                            <i class="fas fa-user"></i>
+                            <span>Kamran Qəhrəmanov</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mobile Apps -->
+                <div class="project-card" data-category="mobile">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>FitTracker App</h3>
+                        <p>Fitness və sağlamlıq izləyici - Flutter</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">Dart</span>
+                        </div>
+                        <div class="project-author">
+                            <i class="fas fa-user"></i>
+                            <span>Elvin Məhərrəmov</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="mobile">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-wallet"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>CryptoWallet</h3>
+                        <p>Kriptovalyuta pul kisəsi - React Native</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React Native</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Blockchain</span>
+                        </div>
+                        <div class="project-author">
+                            <i class="fas fa-user"></i>
+                            <span>Ayna Həsənova</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI & ML Projects -->
+                <div class="project-card" data-category="ai">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>AI Customer Support</h3>
+                        <p>Müştəri dəstəyi üçün chatbot - Python və NLP</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">NLTK</span>
+                            <span class="tech-tag">Transformers</span>
+                        </div>
+                        <div class="project-author">
+                            <i class="fas fa-user"></i>
+                            <span>Orxan Nərimanov</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="ai">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Stock Predictor</h3>
+                        <p>Səhm qiymət proqnozlaşdırıcısı - Machine Learning</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Scikit-learn</span>
+                            <span class="tech-tag">Pandas</span>
+                        </div>
+                        <div class="project-author">
+                            <i class="fas fa-user"></i>
+                            <span>Zaur Əliyev</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- UI/UX Design Projects -->
+                <div class="project-card" data-category="design">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-figma"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Travel App UI</h3>
+                        <p>Səyahət tətbiqi üçün UI/UX dizayn - Figma</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Figma</span>
+                            <span class="tech-tag">Prototype</span>
+                            <span class="tech-tag">User Testing</span>
+                        </div>
+                        <div class="project-author">
+                            <i class="fas fa-user"></i>
+                            <span>Gülnar Bayramova</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="design">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-figma"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Banking Dashboard</h3>
+                        <p>Bank idarəetmə paneli dizaynı - Adobe XD</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Adobe XD</span>
+                            <span class="tech-tag">Design System</span>
+                            <span class="tech-tag">Responsive</span>
+                        </div>
+                        <div class="project-author">
+                            <i class="fas fa-user"></i>
+                            <span>Fərid Ağayev</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Data Science Projects -->
+                <div class="project-card" data-category="data">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Sales Analytics</h3>
+                        <p>Satış məlumatlarının analizi - Python və Tableau</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Tableau</span>
+                            <span class="tech-tag">SQL</span>
+                        </div>
+                        <div class="project-author">
+                            <i class="fas fa-user"></i>
+                            <span>Məhəmməd Rzayev</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="data">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Climate Data Viz</h3>
+                        <p>İqlim dəyişikliyi məlumatlarının vizuallaşdırılması</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">D3.js</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">APIs</span>
+                        </div>
+                        <div class="project-author">
+                            <i class="fas fa-user"></i>
+                            <span>Lalə Əhmədova</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="load-more">
+                <button class="btn btn-outline">Daha Çox Yüklə</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Statistics -->
+    <section class="project-stats">
+        <div class="container">
+            <div class="stats-header">
+                <h2 class="section-title">Layihə Statistikaları</h2>
+                <p class="section-subtitle">Rəqəmlərlə bizim uğurlarımız</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <i class="fas fa-project-diagram"></i>
+                    <h3 class="stat-number" data-count="150">0</h3>
+                    <p>Tamamlanmış Layihə</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-users"></i>
+                    <h3 class="stat-number" data-count="500">0</h3>
+                    <p>Aktiv İştirakçı</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-code-branch"></i>
+                    <h3 class="stat-number" data-count="1200">0</h3>
+                    <p>GitHub Commit</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-star"></i>
+                    <h3 class="stat-number" data-count="25">0</h3>
+                    <p>Mükafat Qazanan</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3><i class="fas fa-graduation-cap"></i> Techera</h3>
+                        <p>Gələcəyin texnologiyalarını bu gün öyrənin</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Xidmətlər</h4>
+                    <ul>
+                        <li><a href="telimler.html">Təlimlər</a></li>
+                        <li><a href="layiheler.html">Layihələr</a></li>
+                        <li><a href="tedbirler.html">Tədbirlər</a></li>
+                        <li><a href="fealiyyet.html">Fəaliyyətlər</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Şirkət</h4>
+                    <ul>
+                        <li><a href="haqqimizda.html">Haqqımızda</a></li>
+                        <li><a href="partnyorlar.html">Partnyorlar</a></li>
+                        <li><a href="yenilikler.html">Yeniliklər</a></li>
+                        <li><a href="elaqe.html">Əlaqə</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Əlaqə Məlumatları</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Nizami küçəsi 203, Bakı</p>
+                        <p><i class="fas fa-phone"></i> +994 12 555 55 55</p>
+                        <p><i class="fas fa-envelope"></i> info@techera.az</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Techera. Bütün hüquqlar qorunur.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

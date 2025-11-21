@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yeniliklər - Techera</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="contact-info">
+                    <span><i class="fas fa-phone"></i> +994 12 555 55 55</span>
+                    <span><i class="fas fa-envelope"></i> info@techera.az</span>
+                </div>
+                <div class="top-buttons">
+                    <button class="top-btn">TMS</button>
+                    <button class="top-btn">PMS</button>
+                    <button class="top-btn">CRTF</button>
+                    <button class="top-btn register-btn">Qeydiyyat</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h2><i class="fas fa-graduation-cap"></i> Techera</h2>
+                </div>
+                <nav class="nav" id="nav">
+                    <ul class="nav-links">
+                        <li><a href="index.html" class="nav-link">Ana səhifə</a></li>
+                        <li class="dropdown">
+                            <a href="haqqimizda.html" class="nav-link dropdown-toggle">Haqqımızda <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="fealiyyet.html">Fəaliyyət istiqamətləri</a></li>
+                                <li><a href="partnyorlar.html">Partnyorlar</a></li>
+                                <li><a href="yenilikler.html" class="active">Yeniliklər</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="layiheler.html" class="nav-link">Layihələr</a></li>
+                        <li><a href="telimler.html" class="nav-link">Təlimlər</a></li>
+                        <li><a href="tedbirler.html" class="nav-link">Tədbirlər</a></li>
+                        <li><a href="elaqe.html" class="nav-link">Əlaqə</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-toggle" id="mobile-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="page-hero-content">
+                <h1 class="page-title">Yeniliklər və Xəbərlər</h1>
+                <p class="page-subtitle">Texnologiya dünyasından son yeniliklər və şirkət xəbərləri</p>
+                <nav class="breadcrumb">
+                    <a href="index.html">Ana səhifə</a>
+                    <span>/</span>
+                    <a href="haqqimizda.html">Haqqımızda</a>
+                    <span>/</span>
+                    <span>Yeniliklər</span>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest News Hero -->
+    <section class="news-hero">
+        <div class="container">
+            <div class="featured-news">
+                <div class="featured-news-content">
+                    <div class="news-category">Əsas Xəbər</div>
+                    <h2>Techera Yeni AI & Machine Learning Akademiyasını Açır</h2>
+                    <p>Süni intellekt sahəsində Azərbaycanda ilk specialized akademiya açılır. Meta və Google şirkətləri ilə partnorluqda həyata keçirilən bu layihə ilə 2025-ci ildə 1000+ AI mütəxəssisi hazırlanacaq.</p>
+                    <div class="news-meta">
+                        <span><i class="fas fa-calendar"></i> 15 Noyabr 2024</span>
+                        <span><i class="fas fa-user"></i> Techera Team</span>
+                        <span><i class="fas fa-eye"></i> 2.5K baxış</span>
+                    </div>
+                    <button class="btn btn-primary">Ətraflı Oxu</button>
+                </div>
+                <div class="featured-news-image">
+                    <div class="news-placeholder">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Categories -->
+    <section class="news-categories">
+        <div class="container">
+            <div class="category-filter">
+                <button class="category-btn active" data-category="all">Hamısı</button>
+                <button class="category-btn" data-category="company">Şirkət Xəbərləri</button>
+                <button class="category-btn" data-category="technology">Texnologiya</button>
+                <button class="category-btn" data-category="education">Təhsil</button>
+                <button class="category-btn" data-category="partnership">Partnorluq</button>
+                <button class="category-btn" data-category="events">Tədbirlər</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Grid -->
+    <section class="news-grid-section">
+        <div class="container">
+            <div class="news-grid" id="news-grid">
+                <!-- Company News -->
+                <article class="news-card" data-category="company">
+                    <div class="news-image">
+                        <div class="news-placeholder">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <div class="news-badge">Şirkət Xəbəri</div>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span><i class="fas fa-calendar"></i> 12 Noyabr 2024</span>
+                            <span><i class="fas fa-tag"></i> Şirkət</span>
+                        </div>
+                        <h3><a href="#">EduTech 5000-ci Məzununu Qəbul Etdi</a></h3>
+                        <p>Şirkətimiz 2019-cu ildə təsis olunduğundan bəri 5000-ci məzunumuzu qəbul etdik. Bu nailiyyət bizim təhsil missiyamızın nə qədər uğurlu olduğunu göstərir.</p>
+                        <div class="news-stats">
+                            <span><i class="fas fa-heart"></i> 234</span>
+                            <span><i class="fas fa-share"></i> 45</span>
+                            <span><i class="fas fa-comment"></i> 12</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Technology News -->
+                <article class="news-card" data-category="technology">
+                    <div class="news-image">
+                        <div class="news-placeholder">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="news-badge">Texnologiya</div>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span><i class="fas fa-calendar"></i> 10 Noyabr 2024</span>
+                            <span><i class="fas fa-tag"></i> AI/ML</span>
+                        </div>
+                        <h3><a href="#">ChatGPT-4 Turbo EduTech Platformasında</a></h3>
+                        <p>OpenAI-nin ən son versiyası olan GPT-4 Turbo modelini təhsil platformamıza inteqrasiya etdik. İndi tələbələrimiz daha güclü AI dəstəyi ilə öyrənə bilərlər.</p>
+                        <div class="news-stats">
+                            <span><i class="fas fa-heart"></i> 456</span>
+                            <span><i class="fas fa-share"></i> 89</span>
+                            <span><i class="fas fa-comment"></i> 34</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Education News -->
+                <article class="news-card" data-category="education">
+                    <div class="news-image">
+                        <div class="news-placeholder">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="news-badge">Təhsil</div>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span><i class="fas fa-calendar"></i> 8 Noyabr 2024</span>
+                            <span><i class="fas fa-tag"></i> Kurrikulum</span>
+                        </div>
+                        <h3><a href="#">Yeni Quantum Computing Kursu Başlayır</a></h3>
+                        <p>IBM ilə əməkdaşlıqda Quantum Computing sahəsində Azərbaycanda ilk kurs başlayır. Gələcəyin texnologiyasını indi öyrənmək üçün qeydiyyat açıqdır.</p>
+                        <div class="news-stats">
+                            <span><i class="fas fa-heart"></i> 189</span>
+                            <span><i class="fas fa-share"></i> 67</span>
+                            <span><i class="fas fa-comment"></i> 23</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Partnership News -->
+                <article class="news-card" data-category="partnership">
+                    <div class="news-image">
+                        <div class="news-placeholder">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <div class="news-badge">Partnorluq</div>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span><i class="fas fa-calendar"></i> 5 Noyabr 2024</span>
+                            <span><i class="fas fa-tag"></i> Microsoft</span>
+                        </div>
+                        <h3><a href="#">Microsoft Azure ilə Strateji Partnorluq</a></h3>
+                        <p>Microsoft Azure komandası ilə bağladığımız yeni müqavilə çərçivəsində bütün tələbələrimiz Azure sertifikatları üçün pulsuz imtahan hüququ alacaq.</p>
+                        <div class="news-stats">
+                            <span><i class="fas fa-heart"></i> 312</span>
+                            <span><i class="fas fa-share"></i> 78</span>
+                            <span><i class="fas fa-comment"></i> 19</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Events News -->
+                <article class="news-card" data-category="events">
+                    <div class="news-image">
+                        <div class="news-placeholder">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <div class="news-badge">Tədbir</div>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span><i class="fas fa-calendar"></i> 3 Noyabr 2024</span>
+                            <span><i class="fas fa-tag"></i> Tech Summit</span>
+                        </div>
+                        <h3><a href="#">Techera Annual Summit 2024 Elanı</a></h3>
+                        <p>25 Dekabr tarixində keçiriləcək illik summit-də beynəlxalq ekspertlər, partner şirkət rəhbərləri və məzunlarımız iştirak edəcək. Qeydiyyat açıqdır.</p>
+                        <div class="news-stats">
+                            <span><i class="fas fa-heart"></i> 267</span>
+                            <span><i class="fas fa-share"></i> 123</span>
+                            <span><i class="fas fa-comment"></i> 45</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- More Technology News -->
+                <article class="news-card" data-category="technology">
+                    <div class="news-image">
+                        <div class="news-placeholder">
+                            <i class="fab fa-react"></i>
+                        </div>
+                        <div class="news-badge">Texnologiya</div>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span><i class="fas fa-calendar"></i> 1 Noyabr 2024</span>
+                            <span><i class="fas fa-tag"></i> Frontend</span>
+                        </div>
+                        <h3><a href="#">React 19 Yeniliklərini Platform İçi Öyrənin</a></h3>
+                        <p>Facebook tərəfindən elan edilən React 19 versiyasının yeniliklərini əhatə edən xüsusi təlim modulumuzu hazırladıq və platformaya əlavə etdik.</p>
+                        <div class="news-stats">
+                            <span><i class="fas fa-heart"></i> 345</span>
+                            <span><i class="fas fa-share"></i> 92</span>
+                            <span><i class="fas fa-comment"></i> 28</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Education News -->
+                <article class="news-card" data-category="education">
+                    <div class="news-image">
+                        <div class="news-placeholder">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <div class="news-badge">Nailiyyət</div>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span><i class="fas fa-calendar"></i> 28 Oktyabr 2024</span>
+                            <span><i class="fas fa-tag"></i> Sertifikat</span>
+                        </div>
+                        <h3><a href="#">1000+ Google Cloud Sertifikatı Təqdim Edildi</a></h3>
+                        <p>Son 6 ayda Google Cloud partnorluq proqramımız çərçivəsində 1000-dən çox professional sertifikat təqdimatı həyata keçirildı. Bu, regionda rekord göstəricidir.</p>
+                        <div class="news-stats">
+                            <span><i class="fas fa-heart"></i> 198</span>
+                            <span><i class="fas fa-share"></i> 56</span>
+                            <span><i class="fas fa-comment"></i> 15</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Company News -->
+                <article class="news-card" data-category="company">
+                    <div class="news-image">
+                        <div class="news-placeholder">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="news-badge">Mükafat</div>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span><i class="fas fa-calendar"></i> 25 Oktyabr 2024</span>
+                            <span><i class="fas fa-tag"></i> Mükafat</span>
+                        </div>
+                        <h3><a href="#">"İlin Ən Yaxşı EdTech Şirkəti" Mükafatı</a></h3>
+                        <p>Azərbaycan Texnologiya Assosiasiyası tərəfindən təqdim edilən "İlin Ən Yaxşı Educational Technology Şirkəti" mükafatını qazandıq.</p>
+                        <div class="news-stats">
+                            <span><i class="fas fa-heart"></i> 567</span>
+                            <span><i class="fas fa-share"></i> 234</span>
+                            <span><i class="fas fa-comment"></i> 87</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Events -->
+                <article class="news-card" data-category="events">
+                    <div class="news-image">
+                        <div class="news-placeholder">
+                            <i class="fas fa-microphone"></i>
+                        </div>
+                        <div class="news-badge">Webinar</div>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span><i class="fas fa-calendar"></i> 22 Oktyabr 2024</span>
+                            <span><i class="fas fa-tag"></i> AI Webinar</span>
+                        </div>
+                        <h3><a href="#">Pulsuz AI Webinar Seriyası Başladı</a></h3>
+                        <p>Həftədə 2 dəfə keçirilən pulsuz AI webinarlarımız başladı. Google və OpenAI ekspertləri ilə birgə təşkil edilən bu sessialar hamıya açıqdır.</p>
+                        <div class="news-stats">
+                            <span><i class="fas fa-heart"></i> 423</span>
+                            <span><i class="fas fa-share"></i> 156</span>
+                            <span><i class="fas fa-comment"></i> 67</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="load-more">
+                <button class="btn btn-outline" id="load-more-btn">Daha Çox Yüklə</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter-signup">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Xəbərlərə Abunə Olun</h2>
+                    <p>Yeniliklardan ilk siz xəbərdar olun. Həftəlik digest və eksklüziv içeriklərimizi qaçırmayın.</p>
+                    <div class="newsletter-features">
+                        <div class="feature">
+                            <i class="fas fa-newspaper"></i>
+                            <span>Həftəlik digest</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-star"></i>
+                            <span>Eksklüziv məqalələr</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-calendar"></i>
+                            <span>Tədbir təqvimi</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="newsletter-form">
+                    <form id="newsletter-form">
+                        <div class="input-group">
+                            <input type="email" placeholder="Email ünvanınızı daxil edin" required>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i>
+                                Abunə Ol
+                            </button>
+                        </div>
+                        <div class="privacy-notice">
+                            <small>Məxfillik siyasətimizi qəbul edirsiniz. Spam göndərmirik və məlumatlarınızı 3-cü tərəfə ötürmürük.</small>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Updates -->
+    <section class="recent-updates">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Son Yeniləmələr</h2>
+                <p class="section-subtitle">Platform və kurslarımızda son dəyişikliklər</p>
+            </div>
+            <div class="updates-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">
+                        <span class="date">18</span>
+                        <span class="month">Noy</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h4>Platform Interface Yeniləndi</h4>
+                        <p>Tələbə paneli yeniləndi, yeni dashboard və progress tracking xüsusiyyətləri əlavə edildi.</p>
+                        <div class="timeline-tags">
+                            <span class="tag">UI/UX</span>
+                            <span class="tag">Platform</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">
+                        <span class="date">15</span>
+                        <span class="month">Noy</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h4>Mobile App Beta Versiyası</h4>
+                        <p>Techera mobile tətbiqi beta versiyasında test edilir. iOS və Android platformlar üçün hazırdır.</p>
+                        <div class="timeline-tags">
+                            <span class="tag">Mobile</span>
+                            <span class="tag">Beta</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">
+                        <span class="date">12</span>
+                        <span class="month">Noy</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h4>AI Mentoring Sistemi</h4>
+                        <p>Hər tələbə üçün fərdiləşdirilmiş AI mentor sistemi aktiv edildi. 24/7 dəstək və tövsiyələr.</p>
+                        <div class="timeline-tags">
+                            <span class="tag">AI</span>
+                            <span class="tag">Mentoring</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">
+                        <span class="date">8</span>
+                        <span class="month">Noy</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h4>Virtual Reality Lab Açıldı</h4>
+                        <p>VR/AR təhsil laboratoriyası fəaliyyətə başladı. İmmersiv öyrənmə təcrübəsi indi mövcuddur.</p>
+                        <div class="timeline-tags">
+                            <span class="tag">VR/AR</span>
+                            <span class="tag">Lab</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3><i class="fas fa-graduation-cap"></i> Techera</h3>
+                        <p>Gələcəyin texnologiyalarını bu gün öyrənin</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Xidmətlər</h4>
+                    <ul>
+                        <li><a href="telimler.html">Təlimlər</a></li>
+                        <li><a href="layiheler.html">Layihələr</a></li>
+                        <li><a href="tedbirler.html">Tədbirlər</a></li>
+                        <li><a href="fealiyyet.html">Fəaliyyətlər</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Şirkət</h4>
+                    <ul>
+                        <li><a href="haqqimizda.html">Haqqımızda</a></li>
+                        <li><a href="partnyorlar.html">Partnyorlar</a></li>
+                        <li><a href="yenilikler.html">Yeniliklər</a></li>
+                        <li><a href="elaqe.html">Əlaqə</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Əlaqə Məlumatları</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Nizami küçəsi 203, Bakı</p>
+                        <p><i class="fas fa-phone"></i> +994 12 555 55 55</p>
+                        <p><i class="fas fa-envelope"></i> info@techera.az</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Techera. Bütün hüquqlar qorunur.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        // News category filtering
+        document.querySelectorAll('.category-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const category = this.dataset.category;
+                
+                // Update active button
+                document.querySelectorAll('.category-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                
+                // Filter news cards
+                const newsCards = document.querySelectorAll('.news-card');
+                newsCards.forEach(card => {
+                    if (category === 'all' || card.dataset.category === category) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Newsletter form
+        document.getElementById('newsletter-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const submitBtn = this.querySelector('button');
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Əlavə edilir...';
+            
+            setTimeout(() => {
+                submitBtn.innerHTML = '<i class="fas fa-check"></i> Uğurla abunə oldunuz!';
+                submitBtn.classList.add('success');
+                
+                setTimeout(() => {
+                    submitBtn.innerHTML = '<i class="fas fa-paper-plane"></i> Abunə Ol';
+                    submitBtn.classList.remove('success');
+                    this.reset();
+                }, 2000);
+            }, 1000);
+        });
+
+        // Load more functionality
+        document.getElementById('load-more-btn').addEventListener('click', function() {
+            this.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Yüklənir...';
+            
+            setTimeout(() => {
+                this.innerHTML = 'Daha Çox Yüklə';
+                // Here you would normally load more content via API
+                alert('Daha çox xəbər mövcud deyil');
+            }, 1000);
+        });
+    </script>
+</body>
+</html>

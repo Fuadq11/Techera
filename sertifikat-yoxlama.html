@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sertifikat Yoxlanması - Techera</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="contact-info">
+                    <span><i class="fas fa-phone"></i> +994 12 555 55 55</span>
+                    <span><i class="fas fa-envelope"></i> info@techera.az</span>
+                </div>
+                <div class="top-buttons">
+                    <button class="top-btn">TMS</button>
+                    <button class="top-btn">PMS</button>
+                    <button class="top-btn active">CRTF</button>
+                    <button class="top-btn register-btn">Qeydiyyat</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h2><i class="fas fa-graduation-cap"></i> Techera</h2>
+                </div>
+                <nav class="nav" id="nav">
+                    <ul class="nav-links">
+                        <li><a href="index.html" class="nav-link">Ana səhifə</a></li>
+                        <li class="dropdown">
+                            <a href="haqqimizda.html" class="nav-link dropdown-toggle">Haqqımızda <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="fealiyyet.html">Fəaliyyət istiqamətləri</a></li>
+                                <li><a href="partnyorlar.html">Partnyorlar</a></li>
+                                <li><a href="yenilikler.html">Yeniliklər</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="layiheler.html" class="nav-link">Layihələr</a></li>
+                        <li><a href="telimler.html" class="nav-link">Təlimlər</a></li>
+                        <li><a href="tedbirler.html" class="nav-link">Tədbirlər</a></li>
+                        <li><a href="elaqe.html" class="nav-link">Əlaqə</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-toggle" id="mobile-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="page-hero-content">
+                <h1 class="page-title">Sertifikat Yoxlanması</h1>
+                <p class="page-subtitle">Sertifikatınızın həqiqiliyini yoxlamaq üçün doğrulama kodunu daxil edin</p>
+                <nav class="breadcrumb">
+                    <a href="index.html">Ana səhifə</a>
+                    <span>/</span>
+                    <span>Sertifikat Yoxlanması</span>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificate Verification Section -->
+    <section class="certificate-verification">
+        <div class="container">
+            <div class="verification-content">
+                <div class="verification-form-section">
+                    <div class="verification-card">
+                        <div class="verification-header">
+                            <div class="verification-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <h2>Sertifikat Doğrulanması</h2>
+                            <p>Techera tərəfindən verilmiş sertifikatların həqiqiliyini yoxlayın</p>
+                        </div>
+                        
+                        <form class="verification-form" id="verificationForm">
+                            <div class="form-group">
+                                <label for="certificateCode">Sertifikat Kodu</label>
+                                <div class="input-wrapper">
+                                    <input 
+                                        type="text" 
+                                        id="certificateCode" 
+                                        name="certificateCode" 
+                                        placeholder="TCH-2024-XXXX-XXXX" 
+                                        required
+                                        maxlength="17"
+                                        pattern="TCH-[0-9]{4}-[A-Z0-9]{4}-[A-Z0-9]{4}"
+                                    >
+                                    <i class="fas fa-barcode input-icon"></i>
+                                </div>
+                                <small class="help-text">Format: TCH-2024-XXXX-XXXX</small>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-verify">
+                                <i class="fas fa-search"></i>
+                                Yoxla
+                            </button>
+                        </form>
+
+                        <div class="verification-result" id="verificationResult" style="display: none;">
+                            <!-- Result will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="verification-info-section">
+                    <div class="info-card">
+                        <h3><i class="fas fa-info-circle"></i> Yoxlama Haqqında</h3>
+                        <ul class="info-list">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>Sertifikat kodu hər sertifikata unikal şəkildə verilir</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>Doğrulama prosesi ani və təhlükəsizdir</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>Yalnız Techera tərəfindən verilmiş sertifikatlar yoxlanılır</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>Bütün məlumatlar şifrələnmiş şəkildə saxlanılır</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card">
+                        <h3><i class="fas fa-question-circle"></i> Tez-tez Verilən Suallar</h3>
+                        <div class="faq-item">
+                            <h4>Sertifikat kodunu haradan tapa bilərəm?</h4>
+                            <p>Sertifikat kodunuz sertifikatın aşağı sağ küncündə yerləşir və "TCH-" ilə başlayır.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>Kod işləmirsə nə etməliyəm?</h4>
+                            <p>Kodu dəqiq daxil etdiyinizə əmin olun. Problem davam edərsə bizimlə əlaqə saxlayın.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>Yoxlama nə qədər vaxt aparır?</h4>
+                            <p>Doğrulama prosesi bir neçə saniyə ərzində tamamlanır və nəticə dərhal göstərilir.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sample Certificates Section -->
+    <section class="sample-certificates">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Sertifikat Nümunələri</h2>
+                <p class="section-subtitle">Techera tərəfindən verilən müxtəlif sertifikat növləri</p>
+            </div>
+            <div class="certificates-grid">
+                <div class="certificate-sample">
+                    <div class="certificate-image">
+                        <div class="certificate-placeholder">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <div class="certificate-overlay">
+                            <span class="certificate-type">Tamamlama Sertifikatı</span>
+                        </div>
+                    </div>
+                    <div class="certificate-details">
+                        <h3>Kurs Tamamlama Sertifikatı</h3>
+                        <p>Təlim proqramını uğurla başa vuran tələbələrə verilir</p>
+                        <ul class="certificate-features">
+                            <li>Unikal doğrulama kodu</li>
+                            <li>Rəqəmsal imza</li>
+                            <li>QR kod və hologram</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="certificate-sample">
+                    <div class="certificate-image">
+                        <div class="certificate-placeholder">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="certificate-overlay">
+                            <span class="certificate-type">Mükafat Sertifikatı</span>
+                        </div>
+                    </div>
+                    <div class="certificate-details">
+                        <h3>Mükafat Sertifikatı</h3>
+                        <p>Üstün nəticə göstərən tələbələrə təqdim olunur</p>
+                        <ul class="certificate-features">
+                            <li>Xüsusi dizayn</li>
+                            <li>Təltif qeydləri</li>
+                            <li>Premium materiallar</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="certificate-sample">
+                    <div class="certificate-image">
+                        <div class="certificate-placeholder">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="certificate-overlay">
+                            <span class="certificate-type">İxtisas Sertifikatı</span>
+                        </div>
+                    </div>
+                    <div class="certificate-details">
+                        <h3>Peşəkar İxtisas Sertifikatı</h3>
+                        <p>Spesifik texnologiyalar üzrə ixtisaslaşma sertifikatı</p>
+                        <ul class="certificate-features">
+                            <li>Beynəlxalq tanınma</li>
+                            <li>Texnoloji sertifikatlaşdırma</li>
+                            <li>Peşəkar reytinq</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="verification-contact">
+        <div class="container">
+            <div class="contact-card">
+                <div class="contact-content">
+                    <h2>Köməyə Ehtiyacınız Var?</h2>
+                    <p>Sertifikat doğrulanması ilə bağlı hər hansı sualınız varsa, bizimlə əlaqə saxlayın.</p>
+                    <div class="contact-options">
+                        <div class="contact-option">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>E-mail</h4>
+                                <p>sertifikat@techera.az</p>
+                            </div>
+                        </div>
+                        <div class="contact-option">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Telefon</h4>
+                                <p>+994 12 555 55 55</p>
+                            </div>
+                        </div>
+                        <div class="contact-option">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>İş Saatları</h4>
+                                <p>B.e - Cümə: 09:00 - 18:00</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="elaqe.html" class="btn btn-outline">Əlaqə Səhifəsi</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3><i class="fas fa-graduation-cap"></i> Techera</h3>
+                        <p>Gələcəyin texnologiyalarını bu gün öyrənin</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Xidmətlər</h4>
+                    <ul>
+                        <li><a href="telimler.html">Təlimlər</a></li>
+                        <li><a href="layiheler.html">Layihələr</a></li>
+                        <li><a href="tedbirler.html">Tədbirlər</a></li>
+                        <li><a href="fealiyyet.html">Fəaliyyətlər</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Şirkət</h4>
+                    <ul>
+                        <li><a href="haqqimizda.html">Haqqımızda</a></li>
+                        <li><a href="partnyorlar.html">Partnyorlar</a></li>
+                        <li><a href="yenilikler.html">Yeniliklər</a></li>
+                        <li><a href="elaqe.html">Əlaqə</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Əlaqə Məlumatları</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Nizami küçəsi 203, Bakı</p>
+                        <p><i class="fas fa-phone"></i> +994 12 555 55 55</p>
+                        <p><i class="fas fa-envelope"></i> info@techera.az</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Techera. Bütün hüquqlar qorunur.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Certificate verification functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const form = document.getElementById('verificationForm');
+            const input = document.getElementById('certificateCode');
+            const result = document.getElementById('verificationResult');
+
+            // Format input as user types
+            input.addEventListener('input', function(e) {
+                let value = e.target.value.toUpperCase().replace(/[^A-Z0-9]/g, '');
+                
+                if (value.length > 3 && !value.startsWith('TCH-')) {
+                    value = 'TCH-' + value.substring(3);
+                } else if (value.length <= 3) {
+                    value = 'TCH-' + value;
+                }
+                
+                // Add hyphens
+                if (value.length > 8) {
+                    value = value.substring(0, 8) + '-' + value.substring(8);
+                }
+                if (value.length > 13) {
+                    value = value.substring(0, 13) + '-' + value.substring(13);
+                }
+                
+                e.target.value = value.substring(0, 17);
+            });
+
+            // Sample certificates for demo
+            const sampleCertificates = {
+                'TCH-2024-ABCD-1234': {
+                    name: 'Əli Məmmədov',
+                    course: 'JavaScript Bootcamp',
+                    date: '15.10.2024',
+                    instructor: 'Rəşad Quliyev',
+                    valid: true
+                },
+                'TCH-2024-EFGH-5678': {
+                    name: 'Leyla Həsənova',
+                    course: 'Python Full Stack',
+                    date: '22.09.2024',
+                    instructor: 'Dr. Səbinə Əliyeva',
+                    valid: true
+                },
+                'TCH-2024-IJKL-9012': {
+                    name: 'Nigar Qəhrəmanova',
+                    course: 'UI/UX Design',
+                    date: '08.11.2024',
+                    instructor: 'Leyla Əliyeva',
+                    valid: true
+                }
+            };
+
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const code = input.value.trim();
+                
+                result.style.display = 'block';
+                
+                if (sampleCertificates[code]) {
+                    const cert = sampleCertificates[code];
+                    result.innerHTML = `
+                        <div class="verification-success">
+                            <div class="result-header">
+                                <i class="fas fa-check-circle"></i>
+                                <h3>Sertifikat Doğrulandı</h3>
+                            </div>
+                            <div class="certificate-info">
+                                <div class="info-row">
+                                    <strong>Ad Soyad:</strong>
+                                    <span>${cert.name}</span>
+                                </div>
+                                <div class="info-row">
+                                    <strong>Kurs:</strong>
+                                    <span>${cert.course}</span>
+                                </div>
+                                <div class="info-row">
+                                    <strong>Tarix:</strong>
+                                    <span>${cert.date}</span>
+                                </div>
+                                <div class="info-row">
+                                    <strong>Müəllim:</strong>
+                                    <span>${cert.instructor}</span>
+                                </div>
+                                <div class="info-row">
+                                    <strong>Status:</strong>
+                                    <span class="status-valid"><i class="fas fa-shield-alt"></i> Həqiqi</span>
+                                </div>
+                            </div>
+                            <div class="verification-stamp">
+                                <i class="fas fa-certificate"></i>
+                                <span>Techera tərəfindən təsdiq edilib</span>
+                            </div>
+                        </div>
+                    `;
+                } else {
+                    result.innerHTML = `
+                        <div class="verification-error">
+                            <div class="result-header">
+                                <i class="fas fa-times-circle"></i>
+                                <h3>Sertifikat Tapılmadı</h3>
+                            </div>
+                            <p>Daxil edilmiş kod üzrə sertifikat tapılmadı. Zəhmət olmasa kodu yenidən yoxlayın.</p>
+                            <div class="error-suggestions">
+                                <h4>Tövsiyələr:</h4>
+                                <ul>
+                                    <li>Kodun düzgün formatda olduğundan əmin olun</li>
+                                    <li>Bütün hərf və rəqəmləri dəqiq daxil edin</li>
+                                    <li>Sertifikatın Techera tərəfindən verildiyini yoxlayın</li>
+                                </ul>
+                            </div>
+                        </div>
+                    `;
+                }
+            });
+
+            // Demo codes info
+            console.log('Demo sertifikat kodları:');
+            Object.keys(sampleCertificates).forEach(code => {
+                console.log(`- ${code} (${sampleCertificates[code].name})`);
+            });
+        });
+    </script>
+</body>
+</html>
